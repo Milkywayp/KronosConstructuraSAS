@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KRONOS Constructora — Construimos para perdurar</title>
+  <meta name="description" content="KRONOS Constructora: arquitectura, obras civiles, diseño y mobiliario arquitectónico en Barranquilla, Colombia. Asesoría inicial sin costo." />
+  <meta name="theme-color" content="#16130f" />
+  <!-- Favicon con fondo blanco sólido: el isotipo negro se ve en pestañas claras y oscuras -->
+  <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="img/favicon-512.png" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@200;300;400;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=20261124" />
+</head>
+<body>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <a href="#inicio" class="nav__brand" aria-label="KRONOS Constructora — Inicio">
+      <img class="brand-logo" src="img/logo-kronos.png" alt="KRONOS Constructora" width="116" height="46" />
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#portafolio">Portafolio</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#cotizador">Cotizar</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto" class="btn btn--sm btn--dark">Contáctanos</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ================= INICIO ================= -->
+    <section class="hero" id="inicio" aria-label="KRONOS Constructora">
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="hero__eyebrow" data-reveal="up">Constructora · Barranquilla, Colombia</p>
+          <h1 class="hero__title">
+            <span class="line">Construimos</span>
+            <span class="line">para <em>perdurar</em></span>
+            <span class="line">en el tiempo.</span>
+          </h1>
+          <span class="hero__rule" aria-hidden="true"></span>
+          <p class="hero__lead" data-reveal="up" data-delay="2">
+            Arquitectura, obras civiles y diseño interior. Cada proyecto nace desde la colectividad:
+            te hacemos parte de cada decisión, de los planos a la entrega de llaves.
+          </p>
+          <div class="hero__actions" data-reveal="up" data-delay="3">
+            <a href="#portafolio" class="btn btn--light">Explorar proyectos <span aria-hidden="true">→</span></a>
+            <a href="#cotizador" class="btn btn--outline">Cotiza tu proyecto</a>
+          </div>
+        </div>
+
+        <aside class="hero__card" data-reveal="left" data-delay="3">
+          <button type="button" class="hero__card-media" data-open-project="casa-san-andres" aria-label="Ver proyecto Casa San Andrés">
+            <img src="img/san-andres/sala.jpg" alt="" />
+            <span class="hero__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </button>
+          <dl class="hero__card-info">
+            <div><dt>Proyecto</dt><dd>Casa San Andrés</dd></div>
+            <div><dt>Tipo</dt><dd>Diseño interior · Render</dd></div>
+            <div><dt>Formato</dt><dd>Recorrido en video</dd></div>
+          </dl>
+        </aside>
+
+        <ul class="hero__tags" data-reveal="up" data-delay="4">
+          <li>— Solidez</li><li>— Precisión</li><li>— Permanencia</li>
+        </ul>
+      </div>
+
+      <div class="hero__bottom">
+        <div class="hero__services">
+          <div class="svc-chip"><b>01</b> Arquitectura</div>
+          <div class="svc-chip"><b>02</b> Obras civiles</div>
+          <div class="svc-chip"><b>03</b> Diseño y planos</div>
+        </div>
+        <a href="#nosotros" class="scroll-cue" aria-label="Bajar a Nosotros"><span></span></a>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Solidez</span><i></i><span>Precisión</span><i></i><span>Colectividad</span><i></i><span>Permanencia</span><i></i>
+        <span>Confianza</span><i></i><span>Progreso</span><i></i><span>Bienestar</span><i></i><span>Respaldo</span><i></i>
+        <span>Solidez</span><i></i><span>Precisión</span><i></i><span>Colectividad</span><i></i><span>Permanencia</span><i></i>
+        <span>Confianza</span><i></i><span>Progreso</span><i></i><span>Bienestar</span><i></i><span>Respaldo</span><i></i>
+      </div>
+    </div>
+
+    <!-- ================= NOSOTROS ================= -->
+    <section class="section about" id="nosotros">
+      <div class="container about__grid">
+        <div class="about__intro">
+          <p class="eyebrow" data-reveal="right">Sobre nosotros</p>
+          <h2 class="h2" data-reveal="up">¿Quiénes <span class="accent">somos?</span></h2>
+          <p class="lead" data-reveal="up" data-delay="1">
+            Somos una constructora enfocada en obras de arquitectura, obras civiles y mobiliario arquitectónico,
+            donde cada proyecto se construye desde la colectividad.
+          </p>
+          <p data-reveal="up" data-delay="2">
+            Creemos que una obra no solo se levanta con materiales, sino con las personas que la hacen posible.
+            Más que clientes, formamos equipo contigo. Estaremos a tu lado para guiarte, explicarte y acompañarte,
+            brindándote la tranquilidad y la confianza de que todo está en buenas manos.
+          </p>
+          <blockquote class="quote" data-reveal="up" data-delay="3">
+            “Tu proyecto es nuestro compromiso: lo construimos contigo, paso a paso.”
+          </blockquote>
+        </div>
+
+        <div class="about__visual" data-reveal="left">
+          <figure class="about__img">
+            <img src="img/san-andres/sala-tv.jpg" alt="Sala con muro de piedra iluminado — render KRONOS" loading="lazy" data-parallax-img />
+          </figure>
+          <div class="about__stats">
+            <div class="stat"><span class="stat__n"><span data-count="100">0</span>%</span><span class="stat__l">Acompañamiento personalizado</span></div>
+            <div class="stat"><span class="stat__n"><span data-count="3">0</span>+</span><span class="stat__l">Líneas de servicio</span></div>
+            <div class="stat"><span class="stat__n">0&nbsp;$</span><span class="stat__l">Asesoría inicial</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container values">
+        <article class="value" data-reveal="up" data-delay="1">
+          <span class="value__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></span>
+          <h3>Solidez</h3>
+          <p>Estructuras diseñadas para resistir y perdurar a lo largo del tiempo.</p>
+        </article>
+        <article class="value" data-reveal="up" data-delay="2">
+          <span class="value__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20 20 4M4 20h6M4 20v-6M8 16l2 2M12 12l2 2M16 8l2 2"/></svg></span>
+          <h3>Precisión</h3>
+          <p>Cada detalle planificado con exactitud técnica y visión profesional.</p>
+        </article>
+        <article class="value" data-reveal="up" data-delay="3">
+          <span class="value__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M10 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg></span>
+          <h3>Colectividad</h3>
+          <p>Trabajamos junto a ti en cada etapa del proceso constructivo.</p>
+        </article>
+        <article class="value" data-reveal="up" data-delay="4">
+          <span class="value__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9"/></svg></span>
+          <h3>Permanencia</h3>
+          <p>Proyectos pensados para trascender generaciones y el paso del tiempo.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= SERVICIOS ================= -->
+    <section class="section services" id="servicios">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal="right">Lo que hacemos</p>
+            <h2 class="h2" data-reveal="up">Nuestros <span class="accent">servicios</span></h2>
+          </div>
+          <p class="section-head__aside" data-reveal="up" data-delay="1">Capacidad técnica, acompañamiento personalizado y cumplimiento en cada etapa.</p>
+        </div>
+
+        <div class="svc-list">
+          <article class="svc" data-reveal="up">
+            <span class="svc__n">01</span><h3>Arquitectura</h3>
+            <p>Diseño y construcción de proyectos habitacionales, comerciales e institucionales con estándares contemporáneos y visión a largo plazo.</p>
+            <img class="svc__img" src="img/san-andres/pasillo.jpg" alt="" loading="lazy" />
+          </article>
+          <article class="svc" data-reveal="up">
+            <span class="svc__n">02</span><h3>Obras civiles</h3>
+            <p>Infraestructura de calidad: andenes, vías, urbanizaciones, demoliciones y construcciones institucionales con ingeniería precisa.</p>
+            <img class="svc__img" src="img/san-andres/lavanderia.jpg" alt="" loading="lazy" />
+          </article>
+          <article class="svc" data-reveal="up">
+            <span class="svc__n">03</span><h3>Diseño y planos</h3>
+            <p>Planos arquitectónicos (2D y 3D), eléctricos, hidrosanitarios, hidráulicos y estructurales, listos para licencia y obra.</p>
+            <img class="svc__img" src="img/san-andres/habitacion.jpg" alt="" loading="lazy" />
+          </article>
+          <article class="svc" data-reveal="up">
+            <span class="svc__n">04</span><h3>Mobiliario arquitectónico</h3>
+            <p>Diseño y fabricación de mobiliario a medida, con materiales de alta calidad que aportan valor estético y funcional.</p>
+            <img class="svc__img" src="img/san-andres/cocina.jpg" alt="" loading="lazy" />
+          </article>
+          <article class="svc" data-reveal="up">
+            <span class="svc__n">05</span><h3>Remodelaciones y asesoría</h3>
+            <p>Transformamos espacios existentes y te acompañamos en planificación, presupuesto, materiales y supervisión de obra con total transparencia.</p>
+            <img class="svc__img" src="img/san-andres/bano.jpg" alt="" loading="lazy" />
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTAFOLIO FILTRABLE ================= -->
+    <section class="section portfolio" id="portafolio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal="right">Obras y diseños</p>
+            <h2 class="h2" data-reveal="up">Nuestro <span class="accent">portafolio</span></h2>
+          </div>
+          <p class="section-head__aside" data-reveal="up" data-delay="1">Haz clic en un proyecto para ver su proceso: galería de fotos, videos y una breve explicación.</p>
+        </div>
+
+        <div class="filters" id="filters" role="group" aria-label="Filtrar por tipo de proyecto" data-reveal="up">
+          <!-- botones generados desde js/data.js -->
+        </div>
+
+        <div class="bento" id="portfolioGrid" aria-live="polite">
+          <!-- tarjetas generadas desde js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EQUIPO ================= -->
+    <section class="section team" id="equipo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal="right">Las personas detrás de cada obra</p>
+            <h2 class="h2" data-reveal="up">Nuestro <span class="accent">equipo</span></h2>
+          </div>
+          <p class="section-head__aside" data-reveal="up" data-delay="1">Profesionales que te acompañan de la primera idea a la entrega de llaves. Toca a cada integrante para conocer su perfil.</p>
+        </div>
+
+        <!-- Tarjetas generadas desde js/data.js (team). Haz clic en una para ver la ficha completa. -->
+        <div class="team__grid" id="teamGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= ASESORÍA + TESTIMONIOS ================= -->
+    <section class="section advice" id="asesoria">
+      <div class="container">
+        <div class="advice__banner" data-reveal="up">
+          <video class="advice__video" autoplay muted loop playsinline preload="metadata" poster="img/san-andres/sala-2.jpg" aria-hidden="true">
+            <source src="video/san-andres/hero-loop.mp4" type="video/mp4" />
+          </video>
+          <div class="advice__copy">
+            <span class="advice__pill">Sin costo · Sin compromiso</span>
+            <h2 class="h2 h2--display">Asesoría inicial<br/><em>sin costo.</em></h2>
+            <p class="lead">Cuéntanos tu idea y te orientamos sobre el lote, el presupuesto y los siguientes pasos para hacerla realidad.</p>
+          </div>
+          <div class="advice__actions">
+            <a class="btn btn--light magnetic" href="https://wa.me/573043953991?text=Hola%20KRONOS%2C%20quiero%20agendar%20la%20asesor%C3%ADa%20inicial%20sin%20costo." target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+              Contacto por WhatsApp
+            </a>
+            <a class="btn btn--outline" href="mailto:kronosconstructorasas@gmail.com?subject=Asesor%C3%ADa%20inicial%20sin%20costo">
+              <svg class="ico ico--stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              Contacto por correo
+            </a>
+          </div>
+        </div>
+
+        <div class="testi" data-reveal="up">
+          <div class="testi__head">
+            <p class="eyebrow">Testimonios</p>
+            <div class="testi__nav">
+              <button class="round-btn" id="testiPrev" aria-label="Testimonio anterior">←</button>
+              <button class="round-btn" id="testiNext" aria-label="Testimonio siguiente">→</button>
+            </div>
+          </div>
+          <div class="testi__viewport" id="testiViewport">
+            <div class="testi__track" id="testiTrack" aria-live="polite">
+              <!-- generado desde js/data.js -->
+            </div>
+          </div>
+          <div class="testi__dots" id="testiDots" role="tablist" aria-label="Elegir testimonio"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COTIZADOR ================= -->
+    <section class="section quote-sec" id="cotizador">
+      <div class="container quote-sec__grid">
+        <div class="quote-sec__intro">
+          <p class="eyebrow" data-reveal="right">Cotizador</p>
+          <h2 class="h2" data-reveal="up">Cotiza tu <span class="accent">proyecto</span></h2>
+          <p class="lead" data-reveal="up" data-delay="1">Elige el servicio y el formulario se adapta a lo que necesitas. Te respondemos con una cotización formal.</p>
+          <ul class="quote-sec__steps" data-reveal="up" data-delay="2">
+            <li><b>1</b> Elige el servicio</li>
+            <li><b>2</b> Completa los datos del proyecto</li>
+            <li><b>3</b> Envíalo por WhatsApp o correo</li>
+          </ul>
+        </div>
+
+        <form class="qform" id="quoteForm" novalidate data-reveal="up">
+          <fieldset class="qform__services">
+            <legend>¿Qué servicio necesitas?</legend>
+            <label class="svc-opt">
+              <input type="radio" name="servicio" value="obras" required />
+              <span><svg viewBox="0 0 24 24"><path d="M2 20h20M4 20V10l4-3 4 3v10M14 20v-6h6v6M6 13h2M6 16h2"/></svg>Obras civiles</span>
+            </label>
+            <label class="svc-opt">
+              <input type="radio" name="servicio" value="construccion" />
+              <span><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 12h6M9 16h6"/></svg>Construcción</span>
+            </label>
+            <label class="svc-opt">
+              <input type="radio" name="servicio" value="disenos" />
+              <span><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M9 21V9M15 9v4h6"/></svg>Diseños</span>
+            </label>
+          </fieldset>
+
+          <p class="qform__hint" id="qHint">Selecciona un servicio para ver los campos.</p>
+
+          <!-- ---- Obras civiles ---- -->
+          <fieldset class="qform__group" data-service="obras" disabled hidden>
+            <legend class="sr-only">Detalles de obras civiles</legend>
+            <div class="field field--full">
+              <label for="oc-actividad">Actividad</label>
+              <select id="oc-actividad" name="Actividad" required>
+                <option value="">Selecciona una actividad</option>
+                <option>Construcción de andén</option>
+                <option>Demolición</option>
+                <option>Excavación y movimiento de tierra</option>
+                <option>Pavimentación / vías</option>
+                <option>Muros y cerramientos</option>
+                <option>Redes de alcantarillado / acueducto</option>
+                <option>Otra</option>
+              </select>
+            </div>
+            <div class="field field--full" data-when="oc-actividad=Otra" hidden>
+              <label for="oc-otra">¿Cuál actividad?</label>
+              <input id="oc-otra" name="Otra actividad" type="text" placeholder="Describe la actividad" />
+            </div>
+            <div class="field">
+              <label for="oc-ml">Metros lineales</label>
+              <div class="unit"><input id="oc-ml" name="Metros lineales" type="number" min="0" step="0.1" inputmode="decimal" placeholder="0" /><span>ml</span></div>
+            </div>
+            <div class="field">
+              <label for="oc-m2">Metros cuadrados</label>
+              <div class="unit"><input id="oc-m2" name="Metros cuadrados" type="number" min="0" step="0.1" inputmode="decimal" placeholder="0" /><span>m²</span></div>
+            </div>
+            <div class="field field--full">
+              <span class="field__label">Cotizas como</span>
+              <div class="seg">
+                <label><input type="radio" name="Tipo de cliente" value="Persona natural" required checked /><span>Persona natural</span></label>
+                <label><input type="radio" name="Tipo de cliente" value="Empresa" /><span>Empresa</span></label>
+              </div>
+            </div>
+            <div class="field" data-when="Tipo de cliente=Empresa" hidden>
+              <label for="oc-empresa">Razón social</label>
+              <input id="oc-empresa" name="Razón social" type="text" />
+            </div>
+            <div class="field" data-when="Tipo de cliente=Empresa" hidden>
+              <label for="oc-nit">NIT</label>
+              <input id="oc-nit" name="NIT" type="text" inputmode="numeric" />
+            </div>
+          </fieldset>
+
+          <!-- ---- Construcción (nueva o remodelación) ---- -->
+          <fieldset class="qform__group" data-service="construccion" disabled hidden>
+            <legend class="sr-only">Detalles de construcción</legend>
+            <div class="field field--full">
+              <span class="field__label">Tipo de obra</span>
+              <div class="seg">
+                <label><input type="radio" name="Tipo de obra" value="Construcción nueva" required /><span>Construcción nueva</span></label>
+                <label><input type="radio" name="Tipo de obra" value="Remodelación" /><span>Remodelación</span></label>
+              </div>
+            </div>
+
+            <!-- Construcción nueva -->
+            <div class="gift field--full" role="note" data-when="Tipo de obra=Construcción nueva" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7Zm0 0h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7Z"/></svg>
+              <p><strong>Si construyes con nosotros, el diseño es un obsequio de la empresa.</strong></p>
+            </div>
+            <div class="field field--full" data-when="Tipo de obra=Construcción nueva" hidden>
+              <span class="field__label">¿Qué quieres construir?</span>
+              <div class="seg">
+                <label><input type="radio" name="Actividad" value="Casa" required /><span>Casa</span></label>
+                <label><input type="radio" name="Actividad" value="Edificio" /><span>Edificio</span></label>
+              </div>
+            </div>
+            <div class="field" data-when="Tipo de obra=Construcción nueva" hidden>
+              <label for="co-lote">Metros cuadrados del lote</label>
+              <div class="unit"><input id="co-lote" name="m² del lote" type="number" min="1" step="0.1" inputmode="decimal" required placeholder="0" /><span>m²</span></div>
+            </div>
+            <div class="field" data-when="Tipo de obra=Construcción nueva" hidden>
+              <label for="co-pisos">Número de pisos</label>
+              <div class="unit"><input id="co-pisos" name="Número de pisos" type="number" min="1" max="30" step="1" inputmode="numeric" required value="1" /><span>pisos</span></div>
+            </div>
+            <div class="field field--full" data-when="Tipo de obra=Construcción nueva" hidden>
+              <span class="field__label">Estado del lote</span>
+              <div class="seg">
+                <label><input type="radio" name="Estado del lote" value="Baldío" required /><span>Baldío</span></label>
+                <label><input type="radio" name="Estado del lote" value="A demoler" /><span>A demoler</span></label>
+              </div>
+            </div>
+
+            <!-- Remodelación -->
+            <div class="gift field--full" role="note" data-when="Tipo de obra=Remodelación" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7Zm0 0h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7Z"/></svg>
+              <p><strong>Si realizas la remodelación con nosotros, el diseño será obsequiado por la empresa.</strong></p>
+            </div>
+            <div class="field field--full" data-when="Tipo de obra=Remodelación" hidden>
+              <span class="field__label">¿Qué tipo de remodelación te gustaría hacer? <small>(puedes elegir varias)</small></span>
+              <div class="checks" data-min="1">
+                <label><input type="checkbox" name="Tipo de remodelación" value="Cocina" /><span>Cocina</span></label>
+                <label><input type="checkbox" name="Tipo de remodelación" value="Baño" /><span>Baño</span></label>
+                <label><input type="checkbox" name="Tipo de remodelación" value="Pisos" /><span>Pisos</span></label>
+                <label><input type="checkbox" name="Tipo de remodelación" value="Fachada" /><span>Fachada</span></label>
+                <label><input type="checkbox" name="Tipo de remodelación" value="Pintura y acabados" /><span>Pintura y acabados</span></label>
+                <label><input type="checkbox" name="Tipo de remodelación" value="Ampliación" /><span>Ampliación</span></label>
+                <label><input type="checkbox" name="Tipo de remodelación" value="Remodelación integral" /><span>Remodelación integral</span></label>
+              </div>
+              <p class="field__err">Elige al menos un tipo de remodelación.</p>
+            </div>
+            <div class="field" data-when="Tipo de obra=Remodelación" hidden>
+              <label for="re-m2">Metros cuadrados a remodelar</label>
+              <div class="unit"><input id="re-m2" name="m² a remodelar" type="number" min="1" step="0.1" inputmode="decimal" required placeholder="0" /><span>m²</span></div>
+            </div>
+          </fieldset>
+
+          <!-- ---- Diseños ---- -->
+          <fieldset class="qform__group" data-service="disenos" disabled hidden>
+            <legend class="sr-only">Detalles de diseños</legend>
+            <div class="gift" role="note">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7Zm0 0h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7Z"/></svg>
+              <p><strong>Si se realiza la construcción del diseño con nosotros, el diseño es un obsequio de la empresa.</strong></p>
+            </div>
+            <div class="field field--full">
+              <span class="field__label">Tipo de diseño</span>
+              <div class="design-opts">
+                <label class="design-opt">
+                  <input type="radio" name="Tipo de diseño" value="Diseño completo" required
+                         data-includes="Arquitectónico 3D, Arquitectónico 2D, Eléctrico, Hidrosanitario, Hidráulico y Estructural" />
+                  <span>
+                    <b>Diseño completo</b>
+                    <small>Todos los planos que necesita tu proyecto:</small>
+                    <ul>
+                      <li>Arquitectónico 3D</li>
+                      <li>Arquitectónico (plano 2D)</li>
+                      <li>Eléctrico</li>
+                      <li>Hidrosanitario</li>
+                      <li>Hidráulico</li>
+                      <li>Estructural</li>
+                    </ul>
+                  </span>
+                </label>
+                <label class="design-opt">
+                  <input type="radio" name="Tipo de diseño" value="Diseño individual" />
+                  <span>
+                    <b>Diseño individual</b>
+                    <small>Elige solo los planos que quieres realizar.</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+            <div class="field field--full" data-when="Tipo de diseño=Diseño individual" hidden>
+              <span class="field__label">¿Qué planos quieres realizar? <small>(puedes elegir varios)</small></span>
+              <div class="checks" data-min="1">
+                <label><input type="checkbox" name="Planos" value="Arquitectónico 3D" /><span>Arquitectónico 3D</span></label>
+                <label><input type="checkbox" name="Planos" value="Arquitectónico (plano 2D)" /><span>Arquitectónico (plano 2D)</span></label>
+                <label><input type="checkbox" name="Planos" value="Eléctrico" /><span>Eléctrico</span></label>
+                <label><input type="checkbox" name="Planos" value="Hidrosanitario" /><span>Hidrosanitario</span></label>
+                <label><input type="checkbox" name="Planos" value="Hidráulico" /><span>Hidráulico</span></label>
+                <label><input type="checkbox" name="Planos" value="Estructural" /><span>Estructural</span></label>
+              </div>
+              <p class="field__err">Elige al menos un plano.</p>
+            </div>
+            <div class="field">
+              <label for="di-m2">Metros cuadrados</label>
+              <div class="unit"><input id="di-m2" name="Metros cuadrados" type="number" min="1" step="0.1" inputmode="decimal" required placeholder="0" /><span>m²</span></div>
+            </div>
+          </fieldset>
+
+          <!-- ---- Comunes: ubicación + cotizante ---- -->
+          <fieldset class="qform__group qform__common" disabled hidden>
+            <legend class="qform__sub">Ubicación y datos de contacto</legend>
+            <div class="field field--full">
+              <label for="q-ubicacion">Ubicación del proyecto</label>
+              <input id="q-ubicacion" name="Ubicación" type="text" required placeholder="Barrio, ciudad o dirección" autocomplete="street-address" />
+            </div>
+            <div class="field">
+              <label for="q-nombre">Nombre completo</label>
+              <input id="q-nombre" name="Nombre" type="text" required autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="q-tel">Teléfono / WhatsApp</label>
+              <input id="q-tel" name="Teléfono" type="tel" required inputmode="tel" autocomplete="tel" pattern="[0-9+ ()-]{7,}" />
+            </div>
+            <div class="field">
+              <label for="q-email">Correo electrónico</label>
+              <input id="q-email" name="Correo" type="email" required autocomplete="email" />
+            </div>
+            <div class="field">
+              <label for="q-doc">Cédula / documento <small>(opcional)</small></label>
+              <input id="q-doc" name="Documento" type="text" inputmode="numeric" />
+            </div>
+            <div class="field field--full">
+              <label for="q-notas">Cuéntanos más <small>(opcional)</small></label>
+              <textarea id="q-notas" name="Comentarios" rows="3" placeholder="Plazos, presupuesto aproximado, ideas…"></textarea>
+            </div>
+            <div class="qform__actions field--full">
+              <button type="submit" class="btn btn--green" data-channel="whatsapp">Enviar por WhatsApp <span aria-hidden="true">→</span></button>
+              <button type="submit" class="btn btn--ghost" data-channel="email">Enviar por correo</button>
+            </div>
+            <p class="qform__status field--full" id="qStatus" role="status"></p>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section faq" id="faq">
+      <div class="container faq__grid">
+        <div>
+          <p class="eyebrow" data-reveal="right">Preguntas frecuentes</p>
+          <h2 class="h2" data-reveal="up">Resolvemos tus <span class="accent">dudas</span></h2>
+          <p class="lead faq__aside" data-reveal="up" data-delay="1">¿No encuentras tu respuesta? Escríbenos y te ayudamos.</p>
+        </div>
+        <div class="accordion" id="faqList" data-reveal="up">
+          <!-- generado desde js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section class="section contact" id="contacto">
+      <div class="container contact__card" data-reveal="up">
+        <figure class="contact__img"><img src="img/san-andres/cocina-2.jpg" alt="" loading="lazy" data-parallax-img /></figure>
+        <div class="contact__body">
+          <p class="eyebrow eyebrow--green">Hablemos</p>
+          <h2 class="h2">¿Listo para<br/><span class="accent">construir juntos?</span></h2>
+          <p class="lead">Tu proyecto merece las mejores manos. Contáctanos y empecemos.</p>
+          <ul class="contact__list">
+            <li><span class="contact__k">Teléfono / WhatsApp</span><a href="https://wa.me/573043953991" target="_blank" rel="noopener">304 395 3991</a></li>
+            <li><span class="contact__k">Email</span><a href="mailto:kronosconstructorasas@gmail.com">kronosconstructorasas@gmail.com</a></li>
+            <li><span class="contact__k">Ubicación</span><span>Barranquilla, Colombia</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img class="brand-logo brand-logo--lg" src="img/logo-kronos.png" alt="KRONOS Constructora" width="182" height="72" loading="lazy" />
+        <p>Construimos para perdurar en el tiempo.</p>
+      </div>
+      <nav class="footer__col" aria-label="Secciones">
+        <h4>Secciones</h4>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#cotizador">Cotizador</a>
+        <a href="#faq">Preguntas frecuentes</a>
+      </nav>
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/573043953991" target="_blank" rel="noopener">304 395 3991</a>
+        <a href="mailto:kronosconstructorasas@gmail.com">kronosconstructorasas@gmail.com</a>
+        <span>Barranquilla, Colombia</span>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year">2026</span> KRONOS Constructora S.A.S.</span>
+      <span>Yullian Prada Beltrán — Arquitecto</span>
+    </div>
+  </footer>
+
+  <!-- ================= WHATSAPP FLOTANTE ================= -->
+  <a class="wa-float" href="https://wa.me/573043953991?text=Hola%20KRONOS%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20proyecto." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+    <span class="wa-float__label">¿Hablamos?</span>
+  </a>
+
+  <!-- ================= MODAL DE PROYECTO ================= -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="document">
+      <button class="modal__close" data-close aria-label="Cerrar">✕</button>
+      <div class="modal__media">
+        <div class="modal__stage" id="pmStage"></div>
+        <div class="modal__thumbs" id="pmThumbs" role="tablist" aria-label="Galería del proyecto"></div>
+      </div>
+      <div class="modal__info">
+        <span class="tag" id="pmTag"></span>
+        <h3 id="pmTitle"></h3>
+        <p class="modal__meta" id="pmMeta"></p>
+        <p class="modal__desc" id="pmDesc"></p>
+        <a class="btn btn--dark btn--sm" href="#cotizador" data-close>Quiero un proyecto así <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL DE INTEGRANTE DEL EQUIPO ================= -->
+  <div class="modal modal--member" id="memberModal" role="dialog" aria-modal="true" aria-labelledby="mmName" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="document">
+      <button class="modal__close" data-close aria-label="Cerrar">✕</button>
+      <div class="mm__photo" id="mmPhoto"></div>
+      <div class="modal__info mm__info">
+        <span class="tag" id="mmRole"></span>
+        <h3 id="mmName"></h3>
+        <p class="modal__desc" id="mmBio"></p>
+        <div class="mm__block">
+          <h4>Áreas de trabajo</h4>
+          <ul class="mm__chips" id="mmFocus"></ul>
+        </div>
+        <dl class="mm__facts">
+          <div><dt>Formación</dt><dd id="mmEdu"></dd></div>
+          <div><dt>Experiencia</dt><dd id="mmExp"></dd></div>
+        </dl>
+        <div class="mm__contact" id="mmContact"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js?v=20261124"></script>
+  <script src="js/main.js?v=20261124" defer></script>
+</body>
+</html>
